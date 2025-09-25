@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kode+Mono:wght@400..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    text-align: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+
+nav {
+    text-align: center;
+}
+
+nav ul {
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    box-shadow: 2px 2px 10px;
+}
+ 
+nav li {
+    color: rgb(255, 255, 255);
+    display: inline-block;
+    margin: 10px 10px 10px 10px;
+    border-radius: 30px;
+}
+
+nav a {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "Fjalla One", sans-serif;
+    color: rgb(255, 6, 6);
+    background-color: black;
+    margin: 30px 470px 30px 470px;
+    padding: 20px;
+    border-radius: 50px;
+    box-shadow: 4px 3px 15px red;
+}
+
+h2 {
+    font-family: "Kode Mono", monospace;
+    margin: 20px;
+}
+
+th p {
+    font-family: "Josefin Sans", sans-serif;
+    margin: 15px;
+}
+
+table {
+    margin: 30px;
+    box-shadow: 5px 5px 15px rgb(94, 18, 18);
+}
+
+th.titulos {
+    color: white;
+    background-color: rgb(146, 146, 146);
+}
+
+th {
+    color: rgb(239, 239, 33);
+    background-color: rgb(94, 18, 18);
+    padding: 10px;
+}
+
+th.ft {
+    padding: 20px;
+}
+
+#fuente {
+    color: yellow;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 20px;
+    margin: 20px;
+}
+
+footer {
+    color: white;
+    background-color: black;
+    height: 90%;
+    text-align: center;
+    padding: 10px 20px 50px 20px;
+}
+
+footer div h2 {
+    font-size: 23px;
+    margin: 20px 20px 20px 20px;
+}
+
+.columna {
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+    margin: 1px 60px 1px 60px;
+}
+
+.columna ul {
+    margin-top: 30px;
+}
+
+.columna ul li {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 18px;
+    list-style-type: none;
+    margin: 20px 20px 20px 20px;
+}
+
+.columna ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}

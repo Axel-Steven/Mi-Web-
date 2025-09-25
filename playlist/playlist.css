@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    font-family: "Fjalla One", sans-serif;
+}
+
+a{
+    font-family: "Kode Mono", monospace;
+}
+
+li, p {
+    font-family: "Josefin Sans", sans-serif;
+}
+ 
+html,
+body {
+    height: 100%;
+}
+ 
+nav {
+    text-align: center;
+}
+
+nav ul {
+    background-color: rgb(96, 4, 21);
+    padding: 10px;
+}
+ 
+nav li {
+    color: white;
+    display: inline-block;
+    margin: 10px 10px 10px 10px;
+    border-radius: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.container {
+    background-color: black;
+    text-align: center;
+    height: 100%;
+}
+ 
+aside {
+    display: inline-block;
+    background-color: rgb(118, 6, 27);
+    padding: 30px 30px 30px 30px;
+    width: 25%;
+    height: 100vh;
+}
+
+aside h1 {
+    color: #ffffff;
+    padding: 20px 10px 10px 10px;
+}
+ 
+aside li {
+    list-style-type: none;
+    padding: 60px 10px 30px 10px;
+}
+
+aside ul li a {
+    color: black;
+    background-color: wheat;
+    padding: 20px 30px 20px 30px;
+    border-radius: 30px;
+}
+ 
+main {
+    color: rgb(0, 0, 0);
+    vertical-align: top;
+    display: inline-block;
+    background-color: #D9BBB0;
+    width: 65%;
+    height: 95vh;
+    border-radius: 50px;
+    margin: 30px 0px 10px 40px;
+
+}
+
+main p {
+    color: rgb(0, 0, 0);
+    margin: 0px 40px 0px 40px;
+    font-size: 19px;
+}
+
+main h1 {
+    color: rgb(0, 0, 0);
+    padding: 25px 0px 20px 0px;
+}
+ 
+main video {
+    margin-top: 40px;
+    border-radius: 40px;
+    box-shadow: 3px 3px 10px;
+}
+
+footer {
+    color: white;
+    background-color: rgb(96, 4, 21);
+    text-align: center;
+    padding: 10px 20px 50px 20px;
+}
+
+footer div h2 {
+    font-size: 23px;
+    margin: 20px 20px 30px 20px;
+}
+
+.columna {
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+    margin: 1px 60px 1px 60px;
+}
+
+.columna ul {
+    margin-top: 0px;
+}
+
+.columna ul li {
+    font-size: 18px;
+    list-style-type: none;
+    margin: 10px 20px 20px 20px;
+}
+
+.columna ul li a {
+    font-family: "Josefin Sans", sans-serif;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+iframe {
+    width: 50vw;
+    height: 28vw;
+    margin-top: 25px;
+    border-radius: 35px;
+    box-shadow: 3px 3px 3px 10px;
+}

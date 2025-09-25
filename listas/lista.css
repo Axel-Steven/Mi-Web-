@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Hind:wght@300;400;500;600;700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    text-align: center;
+    background-color: aquamarine;
+}
+
+nav {
+    text-align: center;
+}
+
+nav ul {
+    background-color: aquamarine;
+    padding: 10px;
+    box-shadow: 2px 2px 10px;
+}
+ 
+nav li {
+    color: white;
+    display: inline-block;
+    margin: 10px 10px 10px 10px;
+    border-radius: 30px;
+}
+
+nav a {
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+.head {
+    color: white;
+    margin: 30px 600px 30px 600px;
+    padding: 30px 30px 30px 20px;
+    background-color: #146551;
+    box-shadow: 3px 5px 10px #3d9b7f;
+    border-radius: 50px;
+}
+
+h1 {
+    font-family: "Asap", sans-serif;
+}
+
+h2 {
+    font-family: "Nunito", sans-serif;
+    padding-bottom: 20px;
+}
+
+h3 {
+    font-family: "Nunito", sans-serif;
+    padding-bottom: 10px;
+}
+
+li {
+    font-family: "Hind", sans-serif;
+    margin: 10px;
+    list-style-type: none;
+}
+
+.dia1 {
+    color: white;
+    background-color: #265C4B;
+    text-align: left;
+    padding: 40px;
+    margin: 50px;
+    margin-left: 200px;
+    margin-right: 900px;
+    border-radius: 40px;
+    box-shadow: 3px 5px 10px #348a6f;
+}
+
+.dia2 {
+    color: white;
+    background-color: #589A8D;
+    text-align: right;
+    padding: 40px;
+    margin: 50px;
+    margin-right: 200px;
+    margin-left: 900px;
+    border-radius: 40px;
+    box-shadow: 3px 5px 10px #5ec3af;  
+}
+
+.dia3 {
+    color: white;
+    background-color: #146551;
+    text-align: left;
+    padding: 40px;
+    margin: 50px;
+    margin-left: 200px;
+    margin-right: 900px;
+    border-radius: 40px;
+    box-shadow: 3px 5px 10px #17aa85;
+}
+
+.dia4 {
+    color: white;
+    background-color: #589A8D;
+    text-align: right;
+    padding: 40px;
+    margin: 50px;
+    margin-right: 200px;
+    margin-left: 900px;
+    border-radius: 40px;
+    box-shadow: 3px 5px 10px #55cab2;  
+}
+
+
+footer {
+    color: white;
+    background-color: #146551;
+    height: 90%;
+    text-align: center;
+    padding: 10px 20px 50px 20px;
+}
+
+footer div h2 {
+    font-size: 23px;
+    margin: 20px 20px 0px 20px;
+}
+
+.columna {
+    text-align: center;
+    display: inline-block;
+    vertical-align: top;
+    margin: 1px 60px 1px 60px;
+}
+
+.columna ul {
+    margin-top: 0px;
+}
+
+.columna ul li {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 18px;
+    list-style-type: none;
+    margin: 10px 20px 20px 20px;
+}
+
+.columna ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}

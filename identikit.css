@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+}
+
+nav {
+    text-align: center;
+}
+
+nav ul {
+    background-color: rgb(255, 234, 208);
+    padding: 10px;
+    box-shadow: 2px 2px 10px;
+}
+ 
+nav li {
+    color: white;
+    display: inline-block;
+    margin: 10px 10px 10px 10px;
+    border-radius: 30px;
+}
+
+nav a {
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "Fjalla One", sans-serif;
+    margin: 50px 30px 30px 30px;
+}
+
+h2 {
+    font-family: "Fjalla One", sans-serif;
+}
+
+p {
+    font-family: "Kode Mono", monospace;
+}
+
+div.contexto {
+    display: inline-flex;
+    margin: 20px 300px 0px 300px ;
+}
+
+div.contexto p {
+    margin: 0px 20px 0px 20px;
+    padding: 30px;
+    font-size: 20px;
+} 
+
+img.perfil {
+    width: 400px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 15px;
+}
+
+div.dire {
+    margin: 20px 350px 80px 350px;
+}
+
+.dire h2 {
+    font-family: "Kode Mono", monospace;
+}
+
+.red1 {
+    width: 30px;
+}
+
+.red2 {
+    width: 31px;
+}
+
+.red3 {
+    width: 30px;
+}
+
+.redT {
+    margin: 1px 10px 1px 10px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+footer {
+    padding: 40px;
+    background-color: bisque;
+    text-align: center
+}
+
+footer h2 {
+    margin-bottom:  35px;
+}
+
+footer div {
+    display: inline-flex;
+}
+
+.red {
+    margin: 10px;
+}

@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Fjalla+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kode+Mono:wght@400..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(220, 255, 253);
+    text-align: center;
+}
+
+
+ul {
+    text-align: end;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+li {
+    display: inline-block;
+    text-align: right;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+li a {
+    font-family: "Kode Mono", monospace;
+    text-decoration: none;
+    color: black;
+
+}
+
+#contexto {
+    margin: 50px 150px 1px 150px;
+}
+
+#titulo {
+    font-family: "Fjalla One", sans-serif;
+    background-color: yellow;
+    padding: 20px;
+    margin: 32px 590px 10px 590px;
+    border-radius: 50px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+}
+
+h1 {
+    font-family: "Fjalla One", sans-serif;
+    background-color: yellow;
+    padding: 20px;
+    margin: 30px 600px 10px 600px;
+    border-radius: 30px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+}
+
+h1.correcta {
+    box-shadow: none;
+    font-size: 15px;
+    margin: 2px 660px;
+}
+
+#win {
+    font-family: "Fjalla One", sans-serif;
+    font-size: 40px;
+    background-color: yellow;
+    padding: 20px;
+    margin: 30px 640px 10px 640px;
+    border-radius: 50px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+}
+
+h2 {
+    font-family: "Kode Mono", monospace;
+    margin: 50px;
+}
+
+h2.lose {
+    font-family: "Kode Mono", monospace;
+    margin-top: 30px;
+}
+
+a.inicio {
+    color: black;
+    display: block;
+    font-family: "Josefin Sans", sans-serif;
+    background-color: yellow;
+    font-size: 35px;
+    padding: 15px;
+    margin: 50px 740px 50px 740px;
+    border-radius: 50px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+    text-decoration: none;
+}
+
+a.boton {
+    color: black;
+    text-decoration: none;
+    display: block;
+    font-family: "Josefin Sans", sans-serif;
+    background-color: yellow;
+    font-size: 25px;
+    padding: 15px;
+    margin: 20px 640px 20px 640px;
+    border-radius: 30px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+}
+
+a.lose {
+    color: black;
+    display: block;
+    font-family: "Josefin Sans", sans-serif;
+    background-color: yellow;
+    font-size: 25px;
+    padding: 15px;
+    margin: 40px 720px 40px 720px;
+    border-radius: 30px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+    text-decoration: none;
+}
+
+p {
+    font-family: "Kode Mono", monospace;
+    font-size: 25px;
+}
+
+p.lose {
+    margin-top: -10px;
+}
+
+#final {
+    font-size: 25px;
+    margin-top: 40px ;
+}
+
+div p {
+    margin: 20px 270px 10px 290px;
+}
+
+div.eleccion {
+    display:inline-flex;
+}
+
+div.eleccion2 {
+    display: inline-flex;
+    margin: 0px 60px 0px 60px;
+}
+
+img {
+    border-radius: 30px;
+    box-shadow: 5px 10px 10px rgb(90, 190, 206);
+}
+
+img.lose {
+    margin: 30px 0px 0px 0px;
+}
+
+#unico {
+    box-shadow: none;
+}
+
+#barra {
+    border-radius: none;
+    box-shadow: none;
+}
+
+
+
+
